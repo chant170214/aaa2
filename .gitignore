@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.cache/
+*.py[cod]
+*.log
+/data/
+/datasets/
+/results/
+/outputs/
+/output/
+.env
+.env.*
+secrets/
