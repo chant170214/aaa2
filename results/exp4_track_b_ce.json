@@ -1,0 +1,39 @@
+{
+  "run_name": "track_b_ce",
+  "track": "Track B (Zero-Scratch 1.58-bit x Ultra-Sparse 20% BrainSLM)",
+  "mode": "ce",
+  "params_total": 49821696,
+  "params_non_embedding": 33044480,
+  "effective_size_mb": 38.2,
+  "active_neuron_pct": 20.0,
+  "prototype_metrics": {
+    "effective_weight_mb": 38.2,
+    "baseline_bf16_mb": 95.0,
+    "weight_compression_ratio": 2.49,
+    "active_neuron_pct": 20.0,
+    "mlp_down_proj_mac_reduction_pct": 80.0,
+    "total_mlp_mac_reduction_pct": 40.0
+  },
+  "time_budget_sec": 300,
+  "steps": 251,
+  "epochs_completed": 2,
+  "total_tokens": 2052176,
+  "train_tok_per_sec": 6815.0,
+  "peak_train_vram_mib": 687.3,
+  "final_train_loss": 4.1404,
+  "eval_bpb": {
+    "bpb": 1.8575,
+    "mean_nll_per_token": 4.9542,
+    "total_tokens": 138037,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.7191,
+    "bytes_per_token": 3.8478,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 5489.5,
+    "eval_time_sec": 25.15,
+    "peak_vram_mib": 504.4
+  },
+  "gen_tok_per_sec": 12.0,
+  "checkpoint_path": null
+}

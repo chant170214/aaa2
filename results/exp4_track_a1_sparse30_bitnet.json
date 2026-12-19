@@ -1,0 +1,27 @@
+{
+  "run_name": "track_a1_sparse30_bitnet",
+  "track": "Track A1 (Brain-like Sparse + BitNet)",
+  "active_neuron_pct": 30.0,
+  "bitnet_158": true,
+  "effective_size_mb": 97.2,
+  "time_budget_sec": 300,
+  "steps": 191,
+  "total_tokens": 780808,
+  "train_tok_per_sec": 2598.4,
+  "peak_train_vram_mib": 1852.4,
+  "final_train_loss": 2.9134,
+  "eval_bpb": {
+    "bpb": 1.5686,
+    "mean_nll_per_token": 4.1836,
+    "total_tokens": 138037,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.7191,
+    "bytes_per_token": 3.8478,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 4736.0,
+    "eval_time_sec": 29.15,
+    "peak_vram_mib": 1520.4
+  },
+  "gen_tok_per_sec": 10.3
+}

@@ -1,0 +1,91 @@
+{
+  "device": {
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_mib": 8150.6,
+    "compute_capability": "12.0",
+    "torch_version": "2.14.1+cu130",
+    "cuda_version": "13.0"
+  },
+  "sdpa_benchmarks": [
+    {
+      "shape": "B=4,H=10,T=512,D=64",
+      "ms_per_iter": 0.66,
+      "tok_per_sec": 3105398.6,
+      "peak_vram_mib": 25.2
+    },
+    {
+      "shape": "B=2,H=10,T=1024,D=64",
+      "ms_per_iter": 1.01,
+      "tok_per_sec": 2026445.4,
+      "peak_vram_mib": 25.2
+    }
+  ],
+  "ce_benchmarks": [
+    {
+      "N": 2048,
+      "H": 640,
+      "V": 32768,
+      "naive_fp32_logits": {
+        "status": "ok",
+        "ms_per_iter": 17.81,
+        "peak_vram_mib": 1130.5
+      },
+      "chunked_ce": {
+        "status": "ok",
+        "ms_per_iter": 35.86,
+        "peak_vram_mib": 317.0
+      }
+    },
+    {
+      "N": 2048,
+      "H": 1024,
+      "V": 151936,
+      "naive_fp32_logits": {
+        "status": "ok",
+        "ms_per_iter": 1016.38,
+        "peak_vram_mib": 5116.8
+      },
+      "chunked_ce": {
+        "status": "ok",
+        "ms_per_iter": 539.73,
+        "peak_vram_mib": 1630.5
+      }
+    },
+    {
+      "N": 4096,
+      "H": 1024,
+      "V": 151936,
+      "naive_fp32_logits": {
+        "status": "ok",
+        "ms_per_iter": 2096.15,
+        "peak_vram_mib": 9864.8
+      },
+      "chunked_ce": {
+        "status": "ok",
+        "ms_per_iter": 510.41,
+        "peak_vram_mib": 1638.5
+      }
+    }
+  ],
+  "torch_compile_probe": {
+    "supported": false,
+    "error": "TritonMissing: Cannot find a working triton installation. Either the package is not installed or it is too old. More information on installing Triton can be found at: https://github.com/triton-lang/triton\n\nSet TORCHDYNAMO_VERBOSE=1 for"
+  },
+  "tokenizer_comparison": {
+    "eval_docs": 300,
+    "total_chars": 191966,
+    "total_utf8_bytes": 531138,
+    "jp_bpe_32k": {
+      "vocab_size": 32768,
+      "total_tokens": 95584,
+      "tokens_per_char": 0.4979,
+      "bytes_per_token": 5.5568
+    },
+    "qwen3_tokenizer": {
+      "vocab_size": 151669,
+      "total_tokens": 137872,
+      "tokens_per_char": 0.7182,
+      "bytes_per_token": 3.8524
+    }
+  }
+}

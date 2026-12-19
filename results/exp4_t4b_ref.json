@@ -1,0 +1,13 @@
+{
+  "run_name": "t4b_ref",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "params_total": 4022468096,
+  "eval_bpb": {
+    "bpb": 0.9483,
+    "mean_nll_per_token": 2.5323,
+    "total_tokens": 137872,
+    "total_utf8_bytes": 531138,
+    "eval_tok_per_sec": 908.4,
+    "eval_time_sec": 151.77
+  }
+}

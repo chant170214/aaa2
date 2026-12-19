@@ -1,0 +1,148 @@
+{
+  "run_name": "b0",
+  "approach": "B (Scratch)",
+  "optimizer": "adamw",
+  "lr_adam": 0.0006,
+  "lr_muon": null,
+  "params_total": 91773568,
+  "params_non_embedding": 70802048,
+  "time_budget_sec": 300,
+  "actual_train_sec": 301.2,
+  "steps": 140,
+  "epochs_completed": 0,
+  "total_tokens": 1146880,
+  "train_tok_per_sec": 3807.7,
+  "peak_train_vram_mib": 964.8,
+  "final_train_loss": 7.3514,
+  "loss_history": [
+    {
+      "step": 1,
+      "elapsed_sec": 2.8,
+      "loss": 10.5352,
+      "tokens": 8192
+    },
+    {
+      "step": 2,
+      "elapsed_sec": 4.9,
+      "loss": 10.5228,
+      "tokens": 16384
+    },
+    {
+      "step": 3,
+      "elapsed_sec": 6.6,
+      "loss": 10.3462,
+      "tokens": 24576
+    },
+    {
+      "step": 4,
+      "elapsed_sec": 8.4,
+      "loss": 9.9248,
+      "tokens": 32768
+    },
+    {
+      "step": 5,
+      "elapsed_sec": 10.2,
+      "loss": 9.6584,
+      "tokens": 40960
+    },
+    {
+      "step": 17,
+      "elapsed_sec": 31.8,
+      "loss": 8.5729,
+      "tokens": 139264
+    },
+    {
+      "step": 29,
+      "elapsed_sec": 53.5,
+      "loss": 8.3739,
+      "tokens": 237568
+    },
+    {
+      "step": 39,
+      "elapsed_sec": 73.7,
+      "loss": 8.3124,
+      "tokens": 319488
+    },
+    {
+      "step": 48,
+      "elapsed_sec": 93.9,
+      "loss": 8.3515,
+      "tokens": 393216
+    },
+    {
+      "step": 58,
+      "elapsed_sec": 114.4,
+      "loss": 8.1271,
+      "tokens": 475136
+    },
+    {
+      "step": 68,
+      "elapsed_sec": 135.8,
+      "loss": 8.3085,
+      "tokens": 557056
+    },
+    {
+      "step": 78,
+      "elapsed_sec": 156.6,
+      "loss": 7.9902,
+      "tokens": 638976
+    },
+    {
+      "step": 87,
+      "elapsed_sec": 176.9,
+      "loss": 7.9092,
+      "tokens": 712704
+    },
+    {
+      "step": 97,
+      "elapsed_sec": 197.6,
+      "loss": 7.6465,
+      "tokens": 794624
+    },
+    {
+      "step": 105,
+      "elapsed_sec": 218.6,
+      "loss": 7.8373,
+      "tokens": 860160
+    },
+    {
+      "step": 114,
+      "elapsed_sec": 240.4,
+      "loss": 7.5212,
+      "tokens": 933888
+    },
+    {
+      "step": 123,
+      "elapsed_sec": 262.7,
+      "loss": 7.3257,
+      "tokens": 1007616
+    },
+    {
+      "step": 132,
+      "elapsed_sec": 284.4,
+      "loss": 7.5274,
+      "tokens": 1081344
+    },
+    {
+      "step": 140,
+      "elapsed_sec": 301.2,
+      "loss": 7.3514,
+      "tokens": 1146880
+    }
+  ],
+  "eval_bpb": {
+    "bpb": 1.9701,
+    "mean_nll_per_token": 7.5883,
+    "total_tokens": 95584,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.4979,
+    "bytes_per_token": 5.5568,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 6831.5,
+    "eval_time_sec": 13.99,
+    "peak_vram_mib": 946.3
+  },
+  "gen_tok_per_sec": 27.7,
+  "checkpoint_path": "C:\\slm_lab\\checkpoints\\scratch_b0.pt"
+}

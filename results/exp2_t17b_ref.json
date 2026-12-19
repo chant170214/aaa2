@@ -1,0 +1,20 @@
+{
+  "run_name": "t17b_ref",
+  "model_id": "Qwen/Qwen3-1.7B",
+  "params_total": 1720574976,
+  "params_non_embedding": 1409410048,
+  "eval_bpb": {
+    "bpb": 1.0705,
+    "mean_nll_per_token": 2.8584,
+    "total_tokens": 137872,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.7182,
+    "bytes_per_token": 3.8524,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 4108.4,
+    "eval_time_sec": 33.56,
+    "peak_vram_mib": 3504.0
+  },
+  "gen_tok_per_sec": 14.9
+}

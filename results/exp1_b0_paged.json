@@ -1,0 +1,112 @@
+{
+  "run_name": "b0",
+  "approach": "B (Scratch)",
+  "optimizer": "adamw",
+  "lr_adam": 0.0006,
+  "lr_muon": null,
+  "params_total": 91773568,
+  "params_non_embedding": 70802048,
+  "time_budget_sec": 300,
+  "actual_train_sec": 312.29,
+  "steps": 20,
+  "epochs_completed": 0,
+  "total_tokens": 163840,
+  "train_tok_per_sec": 524.6,
+  "peak_train_vram_mib": 3183.7,
+  "final_train_loss": 8.4131,
+  "loss_history": [
+    {
+      "step": 1,
+      "elapsed_sec": 15.1,
+      "loss": 10.5352,
+      "tokens": 8192
+    },
+    {
+      "step": 2,
+      "elapsed_sec": 31.4,
+      "loss": 10.5229,
+      "tokens": 16384
+    },
+    {
+      "step": 3,
+      "elapsed_sec": 48.0,
+      "loss": 10.0194,
+      "tokens": 24576
+    },
+    {
+      "step": 4,
+      "elapsed_sec": 65.1,
+      "loss": 9.5549,
+      "tokens": 32768
+    },
+    {
+      "step": 5,
+      "elapsed_sec": 81.8,
+      "loss": 9.381,
+      "tokens": 40960
+    },
+    {
+      "step": 7,
+      "elapsed_sec": 115.3,
+      "loss": 9.0565,
+      "tokens": 57344
+    },
+    {
+      "step": 9,
+      "elapsed_sec": 147.1,
+      "loss": 8.8566,
+      "tokens": 73728
+    },
+    {
+      "step": 11,
+      "elapsed_sec": 177.2,
+      "loss": 8.5557,
+      "tokens": 90112
+    },
+    {
+      "step": 13,
+      "elapsed_sec": 207.0,
+      "loss": 8.4826,
+      "tokens": 106496
+    },
+    {
+      "step": 15,
+      "elapsed_sec": 236.9,
+      "loss": 8.597,
+      "tokens": 122880
+    },
+    {
+      "step": 17,
+      "elapsed_sec": 266.7,
+      "loss": 8.5884,
+      "tokens": 139264
+    },
+    {
+      "step": 19,
+      "elapsed_sec": 296.9,
+      "loss": 8.4828,
+      "tokens": 155648
+    },
+    {
+      "step": 20,
+      "elapsed_sec": 312.2,
+      "loss": 8.4131,
+      "tokens": 163840
+    }
+  ],
+  "eval_bpb": {
+    "bpb": 2.2029,
+    "mean_nll_per_token": 8.4849,
+    "total_tokens": 95584,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.4979,
+    "bytes_per_token": 5.5568,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 2756.9,
+    "eval_time_sec": 34.67,
+    "peak_vram_mib": 950.2
+  },
+  "gen_tok_per_sec": 22.5,
+  "checkpoint_path": "C:\\slm_lab\\checkpoints\\scratch_b0.pt"
+}

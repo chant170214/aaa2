@@ -1,0 +1,156 @@
+{
+  "run_name": "exp3_stage3_bitnet",
+  "stage": "Stage 3 (Post-Recovery BitNet b1.58 QAT)",
+  "bitnet_footprint": {
+    "bit158_params": 176160768,
+    "bf16_params": 33587712,
+    "packed_158bit_mb": 33.2,
+    "bf16_other_mb": 64.1,
+    "effective_total_mb": 97.2,
+    "baseline_bf16_mb": 400.1
+  },
+  "time_budget_sec": 900,
+  "actual_train_sec": 901.08,
+  "steps": 452,
+  "total_tokens": 1849584,
+  "train_tok_per_sec": 2052.6,
+  "peak_train_vram_mib": 1850.7,
+  "final_train_loss": 2.4078,
+  "loss_history": [
+    {
+      "step": 1,
+      "elapsed_sec": 2.3,
+      "loss": 11.0923,
+      "tokens": 4092
+    },
+    {
+      "step": 2,
+      "elapsed_sec": 3.8,
+      "loss": 11.0304,
+      "tokens": 8184
+    },
+    {
+      "step": 3,
+      "elapsed_sec": 5.4,
+      "loss": 10.9549,
+      "tokens": 12276
+    },
+    {
+      "step": 4,
+      "elapsed_sec": 7.2,
+      "loss": 10.7965,
+      "tokens": 16368
+    },
+    {
+      "step": 5,
+      "elapsed_sec": 8.9,
+      "loss": 10.8264,
+      "tokens": 20460
+    },
+    {
+      "step": 40,
+      "elapsed_sec": 70.6,
+      "loss": 6.1414,
+      "tokens": 163680
+    },
+    {
+      "step": 75,
+      "elapsed_sec": 132.1,
+      "loss": 4.649,
+      "tokens": 306900
+    },
+    {
+      "step": 110,
+      "elapsed_sec": 192.6,
+      "loss": 3.9022,
+      "tokens": 450120
+    },
+    {
+      "step": 144,
+      "elapsed_sec": 253.4,
+      "loss": 3.6817,
+      "tokens": 589248
+    },
+    {
+      "step": 175,
+      "elapsed_sec": 313.5,
+      "loss": 3.3278,
+      "tokens": 716100
+    },
+    {
+      "step": 200,
+      "elapsed_sec": 375.4,
+      "loss": 2.5427,
+      "tokens": 818400
+    },
+    {
+      "step": 225,
+      "elapsed_sec": 436.4,
+      "loss": 2.9118,
+      "tokens": 920700
+    },
+    {
+      "step": 252,
+      "elapsed_sec": 497.9,
+      "loss": 2.666,
+      "tokens": 1031184
+    },
+    {
+      "step": 278,
+      "elapsed_sec": 559.7,
+      "loss": 2.8351,
+      "tokens": 1137576
+    },
+    {
+      "step": 310,
+      "elapsed_sec": 621.6,
+      "loss": 2.7236,
+      "tokens": 1268520
+    },
+    {
+      "step": 340,
+      "elapsed_sec": 682.4,
+      "loss": 2.6409,
+      "tokens": 1391280
+    },
+    {
+      "step": 370,
+      "elapsed_sec": 744.3,
+      "loss": 2.7804,
+      "tokens": 1514040
+    },
+    {
+      "step": 406,
+      "elapsed_sec": 804.3,
+      "loss": 2.5332,
+      "tokens": 1661352
+    },
+    {
+      "step": 435,
+      "elapsed_sec": 865.9,
+      "loss": 2.4332,
+      "tokens": 1780020
+    },
+    {
+      "step": 452,
+      "elapsed_sec": 901.0,
+      "loss": 2.4078,
+      "tokens": 1849584
+    }
+  ],
+  "eval_bpb": {
+    "bpb": 1.3709,
+    "mean_nll_per_token": 3.6564,
+    "total_tokens": 138037,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.7191,
+    "bytes_per_token": 3.8478,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 3670.2,
+    "eval_time_sec": 37.61,
+    "peak_vram_mib": 1517.9
+  },
+  "gen_tok_per_sec": 8.6,
+  "checkpoint_dir": "C:\\slm_lab\\checkpoints\\exp3_stage3_bitnet158"
+}

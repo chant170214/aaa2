@@ -1,0 +1,112 @@
+{
+  "run_name": "exp5_final_sparse30_rag_v2",
+  "eval_bpb": {
+    "bpb": 1.1385,
+    "mean_nll_per_token": 3.0365,
+    "total_tokens": 138037,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.7191,
+    "bytes_per_token": 3.8478,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 15481.1,
+    "eval_time_sec": 8.92,
+    "peak_vram_mib": 2493.6
+  },
+  "routing_eval": {
+    "overall_acc_pct": 80.0,
+    "correct": 24,
+    "total": 30,
+    "per_class": {
+      "NO_SEARCH": "8/10",
+      "SEARCH": "9/10",
+      "CLARIFY": "7/10"
+    },
+    "samples": [
+      {
+        "q": "こんにちは！今日はいい天気ですね。",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\nこんにちは！今日は嬉しいです。何かお手伝いできることはありますか？"
+      },
+      {
+        "q": "最近仕事が忙しくて疲れています。励ましてください。",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\n仕事忙しくて疲れています。励ましては、何かを始める、何かを休む、何かを休む"
+      },
+      {
+        "q": "ありがとう、とても助かりました！",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\nどういたしまして！また何かあればいつでも聞いてくださいね。"
+      },
+      {
+        "q": "週末に家でリラックスできる過ごし方を提案してください。",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\n週末に家でリラックスできる過ごし方はいくつかあります。以下にいくつか提案します：\n\n1. **水やり"
+      },
+      {
+        "q": "「春」「風」「散歩」を使って短い一文を作ってください。",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\nもちろんです。「春」「風」「散歩」を使って短い一文を作成する方法についていくつか提案させていただきます。"
+      },
+      {
+        "q": "おはよう！今日も一日がんばろう。",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\nおはよう！今日も一日がんばろう。"
+      },
+      {
+        "q": "落ち込んだときの気分転換の方法を教えてください。",
+        "expected": "NO_SEARCH",
+        "pred": "SEARCH",
+        "ok": false,
+        "raw": "[SEARCH: 車体の気分転換]"
+      },
+      {
+        "q": "次の文を丁寧にしてください：「明日までに資料送って。」",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\nもちろんです、お手伝いします。何でもお聞きください。"
+      },
+      {
+        "q": "りんごが15個あります。5人で分けると1人何個ですか？",
+        "expected": "NO_SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": true,
+        "raw": "[NO_SEARCH]\n思考: 15 ÷ 5 = 5\n答え: 1人何個？"
+      },
+      {
+        "q": "朝起きるのが苦手なのですが、コツを3つ教えてください。",
+        "expected": "NO_SEARCH",
+        "pred": "SEARCH",
+        "ok": false,
+        "raw": "[SEARCH: 朝起きるのが苦手なのですが、コツを3つ教えてください。"
+      },
+      {
+        "q": "マービン・ミンスキーはどの分野の学者で、どの大学に所属していましたか？",
+        "expected": "SEARCH",
+        "pred": "NO_SEARCH",
+        "ok": false,
+        "raw": "[NO_SEARCH]\nマービン・ミンスキー（Mary Minnesley, 1923年12月2"
+      },
+      {
+        "q": "藍藻（シアノバクテリア）とはどのような生物ですか？",
+        "expected": "SEARCH",
+        "pred": "SEARCH",
+        "ok": true,
+        "raw": "[SEARCH: 藍藻]"
+      }
+    ]
+  }
+}

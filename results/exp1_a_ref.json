@@ -1,0 +1,20 @@
+{
+  "run_name": "a_ref",
+  "model_id": "Qwen/Qwen3-0.6B",
+  "params_total": 596049920,
+  "params_non_embedding": 440467456,
+  "eval_bpb": {
+    "bpb": 1.2079,
+    "mean_nll_per_token": 3.2255,
+    "total_tokens": 137872,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.7182,
+    "bytes_per_token": 3.8524,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 5323.9,
+    "eval_time_sec": 25.9,
+    "peak_vram_mib": 2410.5
+  },
+  "gen_tok_per_sec": 11.0
+}

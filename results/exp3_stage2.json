@@ -1,0 +1,179 @@
+{
+  "run_name": "exp3_stage2",
+  "stage": "Stage 2 (Assistant-Masked Chat & Reasoning SFT)",
+  "time_budget_sec": 1200,
+  "actual_train_sec": 1200.16,
+  "steps": 1185,
+  "epochs_completed": 1,
+  "total_tokens": 4853760,
+  "train_tok_per_sec": 4044.3,
+  "peak_train_vram_mib": 1850.4,
+  "final_train_loss": 1.2152,
+  "loss_history": [
+    {
+      "step": 1,
+      "elapsed_sec": 1.7,
+      "loss": 2.4457,
+      "tokens": 4096
+    },
+    {
+      "step": 2,
+      "elapsed_sec": 2.7,
+      "loss": 2.4834,
+      "tokens": 8192
+    },
+    {
+      "step": 3,
+      "elapsed_sec": 3.7,
+      "loss": 2.9203,
+      "tokens": 12288
+    },
+    {
+      "step": 4,
+      "elapsed_sec": 4.7,
+      "loss": 2.6317,
+      "tokens": 16384
+    },
+    {
+      "step": 5,
+      "elapsed_sec": 5.7,
+      "loss": 3.0955,
+      "tokens": 20480
+    },
+    {
+      "step": 65,
+      "elapsed_sec": 65.9,
+      "loss": 2.6682,
+      "tokens": 266240
+    },
+    {
+      "step": 125,
+      "elapsed_sec": 126.1,
+      "loss": 2.4527,
+      "tokens": 512000
+    },
+    {
+      "step": 184,
+      "elapsed_sec": 186.3,
+      "loss": 2.1058,
+      "tokens": 753664
+    },
+    {
+      "step": 244,
+      "elapsed_sec": 247.2,
+      "loss": 2.4185,
+      "tokens": 999424
+    },
+    {
+      "step": 304,
+      "elapsed_sec": 308.2,
+      "loss": 2.1621,
+      "tokens": 1245184
+    },
+    {
+      "step": 363,
+      "elapsed_sec": 368.5,
+      "loss": 2.0614,
+      "tokens": 1486848
+    },
+    {
+      "step": 423,
+      "elapsed_sec": 429.2,
+      "loss": 2.1386,
+      "tokens": 1732608
+    },
+    {
+      "step": 484,
+      "elapsed_sec": 490.1,
+      "loss": 2.1446,
+      "tokens": 1982464
+    },
+    {
+      "step": 543,
+      "elapsed_sec": 550.3,
+      "loss": 2.3125,
+      "tokens": 2224128
+    },
+    {
+      "step": 603,
+      "elapsed_sec": 611.1,
+      "loss": 2.4845,
+      "tokens": 2469888
+    },
+    {
+      "step": 663,
+      "elapsed_sec": 671.9,
+      "loss": 1.4303,
+      "tokens": 2715648
+    },
+    {
+      "step": 723,
+      "elapsed_sec": 732.7,
+      "loss": 1.6629,
+      "tokens": 2961408
+    },
+    {
+      "step": 783,
+      "elapsed_sec": 793.2,
+      "loss": 2.1524,
+      "tokens": 3207168
+    },
+    {
+      "step": 843,
+      "elapsed_sec": 854.1,
+      "loss": 1.6262,
+      "tokens": 3452928
+    },
+    {
+      "step": 903,
+      "elapsed_sec": 914.7,
+      "loss": 1.581,
+      "tokens": 3698688
+    },
+    {
+      "step": 962,
+      "elapsed_sec": 974.8,
+      "loss": 1.8874,
+      "tokens": 3940352
+    },
+    {
+      "step": 1022,
+      "elapsed_sec": 1035.4,
+      "loss": 1.5212,
+      "tokens": 4186112
+    },
+    {
+      "step": 1082,
+      "elapsed_sec": 1095.5,
+      "loss": 1.5423,
+      "tokens": 4431872
+    },
+    {
+      "step": 1141,
+      "elapsed_sec": 1155.8,
+      "loss": 2.1003,
+      "tokens": 4673536
+    },
+    {
+      "step": 1185,
+      "elapsed_sec": 1200.1,
+      "loss": 1.2152,
+      "tokens": 4853760
+    }
+  ],
+  "eval_bpb": {
+    "bpb": 1.1885,
+    "mean_nll_per_token": 3.1699,
+    "total_tokens": 138037,
+    "total_utf8_bytes": 531138,
+    "total_chars": 191966,
+    "tokens_per_char": 0.7191,
+    "bytes_per_token": 3.8478,
+    "truncated_docs": 0,
+    "eval_tok_per_sec": 11204.5,
+    "eval_time_sec": 12.32,
+    "peak_vram_mib": 1500.4
+  },
+  "gen_tok_per_sec": 27.2,
+  "checkpoint_dir": "C:\\slm_lab\\checkpoints\\exp3_stage2"
+}
